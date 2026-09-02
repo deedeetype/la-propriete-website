@@ -29,6 +29,7 @@
       <a href="#accueil">Accueil</a>
       <a href="#services">Services</a>
       <a href="#apropos">À propos</a>
+      <a href="#galerie">Galerie</a>
       <a href="#temoignages">Témoignages</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -37,11 +38,13 @@
   </div>
 </header>
 
+<!-- HERO avec photo background -->
 <section class="hero" id="accueil">
-  <div class="hero-bg"></div>
+  <div class="hero-img" style="background-image:url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1600&q=85&fit=crop')"></div>
+  <div class="hero-overlay"></div>
   <div class="container hero-inner">
     <p class="eyebrow">Confiance • Rigueur • Excellence</p>
-    <h1>Un intérieur impeccable,<br> l'esprit tranquille.</h1>
+    <h1>Un intérieur impeccable,<br>l'esprit tranquille.</h1>
     <p class="hero-sub">La Propriété offre des services d'entretien ménager résidentiel, post-rénovation et commercial d'une qualité irréprochable, partout dans la grande région de Montréal.</p>
     <div class="hero-cta">
       <a href="#contact" class="btn btn-gold">Demander une estimation gratuite</a>
@@ -64,6 +67,7 @@
   </div>
 </section>
 
+<!-- SERVICES avec photos en en-tête de carte -->
 <section class="services" id="services">
   <div class="container">
     <p class="section-eyebrow">Nos services</p>
@@ -72,38 +76,52 @@
 
     <div class="services-grid">
       <div class="service-card">
-        <div class="service-icon">🏠</div>
-        <h3>Ménage résidentiel régulier</h3>
-        <p>Un entretien hebdomadaire, bihebdomadaire ou mensuel adapté à votre horaire : cuisine, salles de bain, chambres et aires communes, comme neuf à chaque visite.</p>
-        <ul class="service-list">
-          <li>Époussetage complet des surfaces</li>
-          <li>Lavage des planchers et aspirateur</li>
-          <li>Désinfection cuisine &amp; salles de bain</li>
-          <li>Fréquence flexible, sans engagement</li>
-        </ul>
+        <div class="service-card-img">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80&fit=crop&crop=center" alt="Cuisine propre et bien entretenue" loading="lazy">
+        </div>
+        <div class="service-card-body">
+          <h3>Ménage résidentiel régulier</h3>
+          <p>Un entretien hebdomadaire, bihebdomadaire ou mensuel adapté à votre horaire : cuisine, salles de bain, chambres et aires communes, comme neuf à chaque visite.</p>
+          <ul class="service-list">
+            <li>Époussetage complet des surfaces</li>
+            <li>Lavage des planchers et aspirateur</li>
+            <li>Désinfection cuisine &amp; salles de bain</li>
+            <li>Fréquence flexible, sans engagement</li>
+          </ul>
+        </div>
       </div>
+
       <div class="service-card featured">
         <div class="service-badge">Populaire</div>
-        <div class="service-icon">🧱</div>
-        <h3>Ménage post-rénovation</h3>
-        <p>Après les travaux, on élimine la poussière fine, les résidus de construction et les traces de peinture pour vous rendre un espace vraiment prêt à vivre.</p>
-        <ul class="service-list">
-          <li>Dépoussiérage fin (murs, plafonds, boiseries)</li>
-          <li>Nettoyage des fenêtres et cadrages</li>
-          <li>Retrait des résidus de plâtre et de colle</li>
-          <li>Nettoyage en profondeur des planchers</li>
-        </ul>
+        <div class="service-card-img">
+          <img src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?w=600&q=80&fit=crop&crop=center" alt="Nettoyage après rénovation" loading="lazy">
+        </div>
+        <div class="service-card-body">
+          <h3>Ménage post-rénovation</h3>
+          <p>Après les travaux, on élimine la poussière fine, les résidus de construction et les traces de peinture pour vous rendre un espace vraiment prêt à vivre.</p>
+          <ul class="service-list">
+            <li>Dépoussiérage fin (murs, plafonds, boiseries)</li>
+            <li>Nettoyage des fenêtres et cadrages</li>
+            <li>Retrait des résidus de plâtre et de colle</li>
+            <li>Nettoyage en profondeur des planchers</li>
+          </ul>
+        </div>
       </div>
+
       <div class="service-card">
-        <div class="service-icon">🏢</div>
-        <h3>Ménage commercial</h3>
-        <p>Bureaux, commerces et espaces professionnels entretenus selon un horaire adapté à vos opérations, avec discrétion et fiabilité.</p>
-        <ul class="service-list">
-          <li>Entretien de bureaux et espaces communs</li>
-          <li>Nettoyage des sanitaires et cuisinettes</li>
-          <li>Horaires flexibles, en dehors des heures</li>
-          <li>Ententes récurrentes personnalisées</li>
-        </ul>
+        <div class="service-card-img">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80&fit=crop&crop=center" alt="Bureaux commerciaux propres" loading="lazy">
+        </div>
+        <div class="service-card-body">
+          <h3>Ménage commercial</h3>
+          <p>Bureaux, commerces et espaces professionnels entretenus selon un horaire adapté à vos opérations, avec discrétion et fiabilité.</p>
+          <ul class="service-list">
+            <li>Entretien de bureaux et espaces communs</li>
+            <li>Nettoyage des sanitaires et cuisinettes</li>
+            <li>Horaires flexibles, en dehors des heures</li>
+            <li>Ententes récurrentes personnalisées</li>
+          </ul>
+        </div>
       </div>
     </div>
     <div class="services-cta">
@@ -112,18 +130,25 @@
   </div>
 </section>
 
+<!-- ABOUT avec vraie photo -->
 <section class="about" id="apropos">
   <div class="container about-grid">
     <div class="about-visual">
-      <div class="about-frame">
-        <div class="about-frame-glow"></div>
-        <p class="about-quote">« La Propriété, c'est le souci du détail dans chaque pièce, chaque fois. »</p>
+      <div class="about-photo-wrap">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=85&fit=crop&crop=center" alt="Professionnelle de ménage en action" loading="lazy">
+        <div class="about-photo-badge">
+          <span class="badge-icon">✨</span>
+          <div>
+            <strong>Satisfaction</strong>
+            <span>garantie à chaque visite</span>
+          </div>
+        </div>
       </div>
     </div>
     <div class="about-content">
       <p class="section-eyebrow">Pourquoi nous choisir</p>
       <h2 class="section-title">Un service qui vous ressemble : sérieux, humain et sans compromis</h2>
-      <p>Chez <strong>La Propriété</strong>, nous croyons qu'un environnement propre contribue directement à votre bien-être et à celui de votre famille ou de vos employés. Notre équipe est sélectionnée avec soin, formée à nos standards et couverte par une assurance responsabilité, pour que vous puissiez nous faire confiance en toute tranquillité.</p>
+      <p>Chez <strong>La Propriété</strong>, nous croyons qu'un environnement propre contribue directement à votre bien-être et à celui de votre famille ou de vos employés. Notre équipe est sélectionnée avec soin, formée à nos standards et couverte par une assurance responsabilité.</p>
       <div class="about-points">
         <div class="about-point">
           <span class="point-icon">🛡️</span>
@@ -143,7 +168,7 @@
           <span class="point-icon">🤝</span>
           <div>
             <h4>Sans engagement</h4>
-            <p>Aucun contrat à long terme signé, une flexibilité totale selon vos besoins.</p>
+            <p>Aucun contrat à long terme, une flexibilité totale selon vos besoins.</p>
           </div>
         </div>
       </div>
@@ -151,22 +176,56 @@
   </div>
 </section>
 
+<!-- GALERIE PHOTO -->
+<section class="galerie" id="galerie">
+  <div class="container">
+    <p class="section-eyebrow">Notre travail</p>
+    <h2 class="section-title">Des résultats qui parlent d'eux-mêmes</h2>
+    <div class="galerie-grid">
+      <div class="galerie-item tall">
+        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=700&q=80&fit=crop&crop=center" alt="Cuisine lumineuse et propre" loading="lazy">
+        <div class="galerie-caption">Cuisine</div>
+      </div>
+      <div class="galerie-item">
+        <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=600&q=80&fit=crop&crop=center" alt="Salle de bain impeccable" loading="lazy">
+        <div class="galerie-caption">Salle de bain</div>
+      </div>
+      <div class="galerie-item">
+        <img src="https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=600&q=80&fit=crop&crop=center" alt="Chambre à coucher propre" loading="lazy">
+        <div class="galerie-caption">Chambre</div>
+      </div>
+      <div class="galerie-item wide">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=80&fit=crop&crop=center" alt="Salon et espace de vie propre" loading="lazy">
+        <div class="galerie-caption">Espace de vie</div>
+      </div>
+      <div class="galerie-item">
+        <img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=600&q=80&fit=crop&crop=center" alt="Détail de nettoyage professionnel" loading="lazy">
+        <div class="galerie-caption">Détail professionnel</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TÉMOIGNAGES -->
 <section class="testimonials" id="temoignages">
   <div class="container">
     <p class="section-eyebrow light">Témoignages</p>
     <h2 class="section-title light">Ce que nos clients disent de nous</h2>
     <div class="testimonials-grid">
       <div class="testimonial-card">
+        <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=80&h=80&q=80&fit=crop&crop=face" alt="Marie-Claude T." loading="lazy">
         <div class="stars">★★★★★</div>
         <p>« Service impeccable et ponctuel. Depuis que La Propriété s'occupe de notre maison, on respire mieux ! »</p>
         <span class="testimonial-name">— Marie-Claude T.</span>
       </div>
       <div class="testimonial-card">
+        <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=80&h=80&q=80&fit=crop&crop=face" alt="Simon D." loading="lazy">
         <div class="stars">★★★★★</div>
         <p>« Le ménage post-rénovation a fait toute la différence, aucune poussière nulle part. Professionnels et minutieux. »</p>
         <span class="testimonial-name">— Simon D.</span>
       </div>
       <div class="testimonial-card">
+        <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=80&h=80&q=80&fit=crop&crop=face" alt="Geneviève L." loading="lazy">
         <div class="stars">★★★★★</div>
         <p>« Nos bureaux sont toujours impeccables. Une équipe fiable sur laquelle on peut vraiment compter. »</p>
         <span class="testimonial-name">— Geneviève L., Gestionnaire</span>
@@ -176,6 +235,8 @@
 </section>
 
 <section class="cta-banner">
+  <div class="cta-banner-bg" style="background-image:url('https://images.unsplash.com/photo-1585412727339-54e4bae3bbf9?w=1400&q=80&fit=crop')"></div>
+  <div class="cta-banner-overlay"></div>
   <div class="container cta-banner-inner">
     <div>
       <h2>Prêt pour un intérieur impeccable ?</h2>
@@ -206,6 +267,9 @@
       <div class="contact-detail">
         <span class="contact-icon">🕘</span>
         <div><h4>Heures d'ouverture</h4><p>Lundi au vendredi, 9h à 17h</p></div>
+      </div>
+      <div class="contact-photo">
+        <img src="https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?w=500&q=80&fit=crop&crop=center" alt="Équipe La Propriété" loading="lazy">
       </div>
     </div>
     <form class="contact-form" id="contactForm">
@@ -240,6 +304,7 @@
       <a href="#accueil">Accueil</a>
       <a href="#services">Services</a>
       <a href="#apropos">À propos</a>
+      <a href="#galerie">Galerie</a>
       <a href="#contact">Contact</a>
     </div>
     <div class="footer-links">
@@ -255,12 +320,11 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <div class="container">© <span id="year"></span> La Propriété — Tous droits réservés.</div>
+    <div class="container">© <span id="year"></span> La Propriété — Tous droits réservés. Photos : <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></div>
   </div>
 </footer>
 
 <a href="tel:5145625734" class="mobile-call" aria-label="Appeler">📞</a>
-
 <script src="script.js"></script>
 </body>
 </html>
