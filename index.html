@@ -35,7 +35,10 @@
   h1{font-family:'Playfair Display',serif;font-size:38px;margin-bottom:12px;}
   .sub{color:#cfd7e6;font-size:16px;margin-bottom:50px;}
   .sub strong{color:var(--gold-light);}
-  .grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;text-align:left;}
+  .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px;text-align:left;}
+  .card--v3{background:linear-gradient(135deg,rgba(201,162,39,0.12),rgba(255,255,255,0.03));border-color:rgba(201,162,39,0.35);}
+  .card-tag--new{background:linear-gradient(90deg,var(--gold),#e8b84b);animation:tagGlow 2s ease-in-out infinite alternate;}
+  @keyframes tagGlow{from{box-shadow:0 0 8px rgba(201,162,39,0.4);}to{box-shadow:0 0 20px rgba(201,162,39,0.8);}}
   .card{
     background:rgba(255,255,255,0.05);
     border:1px solid rgba(255,255,255,0.14);
@@ -58,9 +61,12 @@
   .btn:hover{background:var(--gold-light);}
   .footer-note{margin-top:46px;color:#8b96ac;font-size:13px;}
   .footer-note a{color:var(--gold-light);text-decoration:none;}
-  @media (max-width:720px){
+  @media (max-width:960px){
     .grid{grid-template-columns:1fr;}
-    h1{font-size:28px;}
+    h1{font-size:26px;}
+  }
+  @media (min-width:961px) and (max-width:1100px){
+    .grid{grid-template-columns:1fr 1fr;}
   }
 </style>
 </head>
@@ -74,7 +80,7 @@
       <div class="card">
         <span class="card-tag">Version 1</span>
         <h2>Élégance Prestige</h2>
-        <p>Design classique et haut de gamme inspiré des franchises établies (Adèle+, Ménage-Aide) : mise en page épurée, sections larges, ton rassurant et professionnel.</p>
+        <p>Design classique et haut de gamme inspiré des franchises établies : mise en page épurée, sections larges, ton rassurant et professionnel.</p>
         <div class="card-style">
           <span class="style-chip">Hero plein écran</span>
           <span class="style-chip">Cartes services</span>
@@ -86,13 +92,28 @@
       <div class="card">
         <span class="card-tag">Version 2</span>
         <h2>Moderne &amp; Dynamique</h2>
-        <p>Design plus contemporain inspiré des marques axées réservation en ligne (La Crew, Ménage Mangala) : accents arrondis, étapes claires, sélection de service interactive.</p>
+        <p>Design contemporain avec accents arrondis, étapes numérotées et sélection de service interactive, inspiré des marques de réservation.</p>
         <div class="card-style">
           <span class="style-chip">Hero asymétrique</span>
           <span class="style-chip">Étapes numérotées</span>
           <span class="style-chip">Sélecteur de service</span>
         </div>
         <a class="btn" href="v2/index.html">Voir la Version 2 →</a>
+      </div>
+
+      <div class="card card--v3">
+        <span class="card-tag card-tag--new">✦ Version 3 — Nouveau</span>
+        <h2>Spectaculaire &amp; Cinématique</h2>
+        <p>Parallax multi-couches, animations GSAP/ScrollTrigger, split-text, curseur magnétique, galerie wipe reveal, compteurs et loader premium.</p>
+        <div class="card-style">
+          <span class="style-chip">Parallax hero + interludes</span>
+          <span class="style-chip">GSAP ScrollTrigger</span>
+          <span class="style-chip">Wipe gallery</span>
+          <span class="style-chip">Curseur magnétique</span>
+          <span class="style-chip">Split chars</span>
+          <span class="style-chip">Loader animé</span>
+        </div>
+        <a class="btn" href="v3/index.html">Voir la Version 3 →</a>
       </div>
     </div>
 

@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Propriété — L'excellence de l'entretien ménager</title>
+<meta name="description" content="La Propriété — Entretien ménager résidentiel, post-rénovation et commercial. Montréal. 514-562-5734">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+
+<!-- ░░ CUSTOM CURSOR ░░ -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursorFollower"></div>
+
+<!-- ░░ LOADER ░░ -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">
+      <span class="loader-p">P</span>
+    </div>
+    <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+    <p class="loader-text">La Propriété</p>
+  </div>
+</div>
+
+<!-- ░░ NAVIGATION ░░ -->
+<nav class="nav" id="nav">
+  <a href="#hero" class="nav-logo" data-magnetic>
+    <span class="nav-logo-p">P</span>
+    <span class="nav-logo-name">La Propriété</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services" class="nav-link" data-magnetic>Services</a></li>
+    <li><a href="#process" class="nav-link" data-magnetic>Processus</a></li>
+    <li><a href="#galerie" class="nav-link" data-magnetic>Galerie</a></li>
+    <li><a href="#contact" class="nav-link" data-magnetic>Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta" data-magnetic>
+    <span>Estimation gratuite</span>
+    <svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+  <button class="nav-burger" id="navBurger">
+    <span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services" class="mm-link">Services</a>
+  <a href="#process" class="mm-link">Processus</a>
+  <a href="#galerie" class="mm-link">Galerie</a>
+  <a href="#contact" class="mm-link">Contact</a>
+  <a href="tel:5145625734" class="mm-phone">514-562-5734</a>
+</div>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+     HERO — PARALLAX MULTI-COUCHES
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<section class="hero" id="hero">
+  <!-- Couches de parallax -->
+  <div class="hero-layer hero-layer-bg" data-parallax-speed="0.5"
+       style="background-image:url('../images/aspirateur-residantiel.jpg')"></div>
+  <div class="hero-layer hero-layer-overlay"></div>
+  <div class="hero-layer hero-layer-grain"></div>
+
+  <!-- Éléments flottants -->
+  <div class="hero-float float-1" data-parallax-speed="0.2">
+    <span class="float-label">Résidentiel</span>
+  </div>
+  <div class="hero-float float-2" data-parallax-speed="0.35">
+    <span class="float-label">Post-rénovation</span>
+  </div>
+  <div class="hero-float float-3" data-parallax-speed="0.15">
+    <span class="float-label">Commercial</span>
+  </div>
+
+  <!-- Contenu hero -->
+  <div class="hero-content">
+    <p class="hero-eyebrow" data-reveal="fade-up">Montréal — Depuis des années</p>
+    <h1 class="hero-title">
+      <span class="hero-line" data-split-line>
+        <span class="word" data-split-word>L'excellence</span>
+        <span class="word italic" data-split-word>en toute</span>
+      </span>
+      <span class="hero-line" data-split-line>
+        <span class="word gold" data-split-word>propriété.</span>
+      </span>
+    </h1>
+    <p class="hero-sub" data-reveal="fade-up" data-delay="0.6">
+      Un intérieur impeccable, l'esprit tranquille. Notre équipe uniformée s'engage à livrer un résultat irréprochable — chaque fois, sans exception.
+    </p>
+    <div class="hero-actions" data-reveal="fade-up" data-delay="0.8">
+      <a href="#contact" class="btn-hero" data-magnetic>
+        <span class="btn-text">Estimation gratuite</span>
+        <span class="btn-bg"></span>
+      </a>
+      <a href="tel:5145625734" class="hero-tel" data-magnetic>
+        <span class="tel-ring"></span>
+        514-562-5734
+      </a>
+    </div>
+  </div>
+
+  <!-- Indicateur de scroll -->
+  <div class="scroll-indicator">
+    <div class="scroll-line"><div class="scroll-dot"></div></div>
+    <span>Défiler</span>
+  </div>
+
+  <!-- Stat badges flottants -->
+  <div class="hero-stat-1 hero-stat" data-parallax-speed="0.25">
+    <strong>100%</strong>
+    <span>Satisfaction</span>
+  </div>
+  <div class="hero-stat-2 hero-stat" data-parallax-speed="0.3">
+    <strong>3</strong>
+    <span>Services</span>
+  </div>
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+     MARQUEE RUBAN
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<div class="marquee-section">
+  <div class="marquee-track" id="marqueeTrack">
+    <span>Ménage résidentiel</span><span class="dot">✦</span>
+    <span>Post-rénovation</span><span class="dot">✦</span>
+    <span>Ménage commercial</span><span class="dot">✦</span>
+    <span>514-562-5734</span><span class="dot">✦</span>
+    <span>Montréal &amp; environs</span><span class="dot">✦</span>
+    <span>Estimation gratuite</span><span class="dot">✦</span>
+    <!-- dupliqué pour boucle infinie -->
+    <span>Ménage résidentiel</span><span class="dot">✦</span>
+    <span>Post-rénovation</span><span class="dot">✦</span>
+    <span>Ménage commercial</span><span class="dot">✦</span>
+    <span>514-562-5734</span><span class="dot">✦</span>
+    <span>Montréal &amp; environs</span><span class="dot">✦</span>
+    <span>Estimation gratuite</span><span class="dot">✦</span>
+  </div>
+</div>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+     SERVICES — CARDS CINÉMATIQUES
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<section class="services" id="services">
+  <div class="services-header">
+    <p class="eyebrow-label" data-reveal="fade-up">Nos services</p>
+    <h2 class="section-title" data-split-chars>
+      Une solution pour<br><em>chaque espace.</em>
+    </h2>
+  </div>
+
+  <div class="services-grid">
+    <!-- Card 1 -->
+    <div class="svc-card" data-reveal="clip-up" data-delay="0">
+      <div class="svc-card-img">
+        <img src="../images/salle-de-bain.jpg" alt="Ménage résidentiel" loading="lazy">
+        <div class="svc-card-img-overlay"></div>
+      </div>
+      <div class="svc-card-num">01</div>
+      <div class="svc-card-body">
+        <h3>Ménage résidentiel régulier</h3>
+        <p>Hebdomadaire, bihebdomadaire ou mensuel — cuisine, salles de bain, chambres, aires communes. Adaptés à votre rythme de vie.</p>
+        <ul>
+          <li>Époussetage &amp; surfaces</li>
+          <li>Planchers &amp; aspirateur</li>
+          <li>Désinfection complète</li>
+          <li>Sans engagement</li>
+        </ul>
+        <a href="#contact" class="svc-link">
+          <span>Réserver</span>
+          <svg viewBox="0 0 24 24" width="18"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="svc-card svc-card--featured" data-reveal="clip-up" data-delay="0.12">
+      <div class="svc-card-img">
+        <img src="../images/aspirateur-residantiel.jpg" alt="Post-rénovation" loading="lazy">
+        <div class="svc-card-img-overlay"></div>
+        <div class="svc-featured-tag">Populaire</div>
+      </div>
+      <div class="svc-card-num">02</div>
+      <div class="svc-card-body">
+        <h3>Ménage post-rénovation</h3>
+        <p>Poussière fine, résidus de plâtre, traces de peinture — on remet votre espace à neuf, prêt à habiter, du plafond au plancher.</p>
+        <ul>
+          <li>Dépoussiérage fin total</li>
+          <li>Fenêtres &amp; boiseries</li>
+          <li>Résidus de construction</li>
+          <li>Nettoyage en profondeur</li>
+        </ul>
+        <a href="#contact" class="svc-link">
+          <span>Réserver</span>
+          <svg viewBox="0 0 24 24" width="18"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="svc-card" data-reveal="clip-up" data-delay="0.24">
+      <div class="svc-card-img">
+        <img src="../images/bureau-commercial.jpg" alt="Commercial" loading="lazy">
+        <div class="svc-card-img-overlay"></div>
+      </div>
+      <div class="svc-card-num">03</div>
+      <div class="svc-card-body">
+        <h3>Ménage commercial</h3>
+        <p>Bureaux, commerces, espaces professionnels — ententes récurrentes, horaires flexibles hors opération, discrétion garantie.</p>
+        <ul>
+          <li>Bureaux &amp; espaces communs</li>
+          <li>Sanitaires &amp; cuisinettes</li>
+          <li>Horaires hors-heures</li>
+          <li>Contrats personnalisés</li>
+        </ul>
+        <a href="#contact" class="svc-link">
+          <span>Réserver</span>
+          <svg viewBox="0 0 24 24" width="18"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+     PARALLAX INTERLUDE — Photo plein écran
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<div class="parallax-interlude" id="interlude1">
+  <div class="pi-img" data-parallax-speed="0.4"
+       style="background-image:url('../images/salon-propre.jpg')"></div>
+  <div class="pi-overlay"></div>
+  <div class="pi-content">
+    <p class="pi-quote" data-split-chars>« Le souci du détail<br>dans chaque pièce,<br>chaque fois. »</p>
+    <div class="pi-badge">
+      <span class="pi-badge-num" data-counter="100">0</span>%
+      <span>satisfaction garantie</span>
+    </div>
+  </div>
+</div>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+     CHIFFRES CLÉS — Counter animé
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<section class="numbers">
+  <div class="numbers-grid">
+    <div class="num-item" data-reveal="fade-up" data-delay="0">
+      <div class="num-value">
+        <span class="num-count" data-counter="3">0</span>
+      </div>
+      <div class="num-label">Services spécialisés</div>
+    </div>
+    <div class="num-item" data-reveal="fade-up" data-delay="0.1">
+      <div class="num-value">
+        <span class="num-count" data-counter="100">0</span><span class="num-suffix">%</span>
+      </div>
+      <div class="num-label">Satisfaction visée</div>
+    </div>
+    <div class="num-item" data-reveal="fade-up" data-delay="0.2">
+      <div class="num-value">
+        <span class="num-count" data-counter="24">0</span><span class="num-suffix">h</span>
+      </div>
+      <div class="num-label">Réponse garantie</div>
+    </div>
+    <div class="num-item" data-reveal="fade-up" data-delay="0.3">
+      <div class="num-value">
+        <span class="num-suffix num-free">0$</span>
+      </div>
+      <div class="num-label">Estimation gratuite</div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+     PROCESSUS — Timeline animée
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<section class="process" id="process">
+  <div class="process-header">
+    <p class="eyebrow-label" data-reveal="fade-up">Simple &amp; transparent</p>
+    <h2 class="section-title" data-reveal="fade-up">Comment ça<br><em>fonctionne.</em></h2>
+  </div>
+  <div class="process-track">
+    <div class="process-line">
+      <div class="process-line-fill" id="processLineFill"></div>
+    </div>
+    <div class="process-steps">
+      <div class="pstep" data-reveal="fade-up" data-delay="0">
+        <div class="pstep-num">01</div>
+        <div class="pstep-icon">📞</div>
+        <h4>Contactez-nous</h4>
+        <p>Appelez le 514-562-5734 ou remplissez notre formulaire avec vos besoins.</p>
+      </div>
+      <div class="pstep" data-reveal="fade-up" data-delay="0.1">
+        <div class="pstep-num">02</div>
+        <div class="pstep-icon">📋</div>
+        <h4>Estimation gratuite</h4>
+        <p>Soumission claire sous 24h, sans surprise ni engagement long terme.</p>
+      </div>
+      <div class="pstep" data-reveal="fade-up" data-delay="0.2">
+        <div class="pstep-num">03</div>
+        <div class="pstep-icon">📅</div>
+        <h4>Planifiez</h4>
+        <p>Choisissez votre date et fréquence — ponctuel ou récurrent.</p>
+      </div>
+      <div class="pstep" data-reveal="fade-up" data-delay="0.3">
+        <div class="pstep-num">04</div>
+        <div class="pstep-icon">✨</div>
+        <h4>Profitez</h4>
+        <p>Notre équipe uniformée s'occupe de tout. Résultat garanti.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+     GALERIE — Wipe reveal cinématique
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<section class="galerie" id="galerie">
+  <div class="galerie-header">
+    <p class="eyebrow-label" data-reveal="fade-up">Notre travail</p>
+    <h2 class="section-title" data-reveal="fade-up">Des résultats qui<br><em>parlent d'eux-mêmes.</em></h2>
+  </div>
+
+  <div class="galerie-mosaic">
+    <div class="gal-item gal-large" data-reveal="wipe-right">
+      <div class="gal-wipe"></div>
+      <img src="../images/salon-propre.jpg" alt="Salon résidentiel" loading="lazy">
+      <div class="gal-info"><span>Résidentiel — Salon</span></div>
+    </div>
+    <div class="gal-col-right">
+      <div class="gal-item" data-reveal="wipe-left" data-delay="0.1">
+        <div class="gal-wipe"></div>
+        <img src="../images/salle-de-bain.jpg" alt="Salle de bain" loading="lazy">
+        <div class="gal-info"><span>Salle de bain</span></div>
+      </div>
+      <div class="gal-item" data-reveal="wipe-left" data-delay="0.2">
+        <div class="gal-wipe"></div>
+        <img src="../images/chambre-propre.jpg" alt="Chambre" loading="lazy">
+        <div class="gal-info"><span>Chambre</span></div>
+      </div>
+    </div>
+    <div class="gal-item gal-wide" data-reveal="wipe-right" data-delay="0.1">
+      <div class="gal-wipe"></div>
+      <img src="../images/cuisine-commerciale.jpg" alt="Cuisine commerciale" loading="lazy">
+      <div class="gal-info"><span>Cuisine commerciale</span></div>
+    </div>
+    <div class="gal-item" data-reveal="wipe-left" data-delay="0.2">
+      <div class="gal-wipe"></div>
+      <img src="../images/bureau-commercial.jpg" alt="Bureau commercial" loading="lazy">
+      <div class="gal-info"><span>Bureaux commerciaux</span></div>
+    </div>
+    <div class="gal-item" data-reveal="wipe-right" data-delay="0.3">
+      <div class="gal-wipe"></div>
+      <img src="../images/nettoyage-commercial.jpg" alt="Désinfection" loading="lazy">
+      <div class="gal-info"><span>Désinfection</span></div>
+    </div>
+    <div class="gal-item" data-reveal="wipe-left" data-delay="0.4">
+      <div class="gal-wipe"></div>
+      <img src="../images/aspirateur-residantiel.jpg" alt="Grand espace résidentiel" loading="lazy">
+      <div class="gal-info"><span>Grand espace résidentiel</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+     PARALLAX INTERLUDE 2 — CTA cinématique
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<div class="parallax-interlude pi-cta" id="interlude2">
+  <div class="pi-img" data-parallax-speed="0.45"
+       style="background-image:url('../images/chambre-propre.jpg')"></div>
+  <div class="pi-overlay pi-overlay-gold"></div>
+  <div class="pi-cta-content">
+    <h2 data-split-chars>Prêt pour un<br>intérieur impeccable ?</h2>
+    <p data-reveal="fade-up">Estimation gratuite sous 24h. Aucun engagement.</p>
+    <a href="#contact" class="btn-hero btn-hero-light" data-magnetic>
+      <span class="btn-text">Obtenir ma soumission</span>
+      <span class="btn-bg"></span>
+    </a>
+  </div>
+</div>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+     TÉMOIGNAGES
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<section class="temoignages">
+  <div class="temo-header">
+    <p class="eyebrow-label" data-reveal="fade-up">Témoignages</p>
+    <h2 class="section-title" data-reveal="fade-up">Ils nous font<br><em>confiance.</em></h2>
+  </div>
+  <div class="temo-grid">
+    <div class="temo-card" data-reveal="fade-up" data-delay="0">
+      <div class="temo-quote-mark">"</div>
+      <div class="temo-stars">★★★★★</div>
+      <p>Service impeccable et ponctuel. Depuis que La Propriété s'occupe de notre maison, on respire mieux. L'équipe est professionnelle et discrète.</p>
+      <div class="temo-author">
+        <div class="temo-avatar">M</div>
+        <div>
+          <strong>Marie-Claude T.</strong>
+          <span>Montréal</span>
+        </div>
+      </div>
+    </div>
+    <div class="temo-card temo-card--gold" data-reveal="fade-up" data-delay="0.12">
+      <div class="temo-quote-mark">"</div>
+      <div class="temo-stars">★★★★★</div>
+      <p>Le ménage post-rénovation a fait toute la différence, aucune poussière nulle part. Des professionnels minutieux qu'on recommande sans hésiter.</p>
+      <div class="temo-author">
+        <div class="temo-avatar">S</div>
+        <div>
+          <strong>Simon D.</strong>
+          <span>Laval</span>
+        </div>
+      </div>
+    </div>
+    <div class="temo-card" data-reveal="fade-up" data-delay="0.24">
+      <div class="temo-quote-mark">"</div>
+      <div class="temo-stars">★★★★★</div>
+      <p>Nos bureaux sont toujours impeccables. Une équipe fiable sur laquelle on peut vraiment compter, semaine après semaine. Exceptionnel.</p>
+      <div class="temo-author">
+        <div class="temo-avatar">G</div>
+        <div>
+          <strong>Geneviève L.</strong>
+          <span>Gestionnaire d'immeuble</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+     CONTACT — Split screen
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<section class="contact" id="contact">
+  <div class="contact-left">
+    <div class="contact-left-img" data-parallax-speed="0.3"
+         style="background-image:url('../images/nettoyage-commercial.jpg')"></div>
+    <div class="contact-left-overlay"></div>
+    <div class="contact-left-content">
+      <h2 data-reveal="fade-up">Parlons de votre<br><em>projet.</em></h2>
+      <div class="contact-infos">
+        <a href="tel:5145625734" class="contact-info-item" data-reveal="fade-up" data-delay="0.1">
+          <span class="ci-icon">📞</span>
+          <div>
+            <small>Téléphone</small>
+            <strong>514-562-5734</strong>
+          </div>
+        </a>
+        <a href="mailto:info@laproprietesdm.ca" class="contact-info-item" data-reveal="fade-up" data-delay="0.2">
+          <span class="ci-icon">✉️</span>
+          <div>
+            <small>Courriel</small>
+            <strong>info@laproprietesdm.ca</strong>
+          </div>
+        </a>
+        <div class="contact-info-item" data-reveal="fade-up" data-delay="0.3">
+          <span class="ci-icon">📍</span>
+          <div>
+            <small>Territoire</small>
+            <strong>Grand Montréal &amp; environs</strong>
+          </div>
+        </div>
+        <div class="contact-info-item" data-reveal="fade-up" data-delay="0.4">
+          <span class="ci-icon">🕘</span>
+          <div>
+            <small>Heures</small>
+            <strong>Lun–Ven, 9h à 17h</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact-right">
+    <form class="cform" id="contactForm">
+      <p class="eyebrow-label">Estimation gratuite</p>
+      <h3>Envoyez-nous<br>votre demande</h3>
+
+      <div class="cform-row">
+        <div class="cform-field">
+          <input type="text" id="cNom" placeholder=" " required>
+          <label for="cNom">Nom complet</label>
+          <span class="cform-line"></span>
+        </div>
+        <div class="cform-field">
+          <input type="tel" id="cTel" placeholder=" " required>
+          <label for="cTel">Téléphone</label>
+          <span class="cform-line"></span>
+        </div>
+      </div>
+
+      <div class="cform-field">
+        <input type="email" id="cEmail" placeholder=" " required>
+        <label for="cEmail">Courriel</label>
+        <span class="cform-line"></span>
+      </div>
+
+      <div class="cform-services">
+        <button type="button" class="csvc-btn" data-svc="Résidentiel régulier">
+          🏠 Résidentiel
+        </button>
+        <button type="button" class="csvc-btn" data-svc="Post-rénovation">
+          🧱 Post-rénovation
+        </button>
+        <button type="button" class="csvc-btn" data-svc="Commercial">
+          🏢 Commercial
+        </button>
+      </div>
+
+      <div class="cform-field">
+        <textarea id="cMsg" rows="3" placeholder=" "></textarea>
+        <label for="cMsg">Détails du projet</label>
+        <span class="cform-line"></span>
+      </div>
+
+      <button type="submit" class="btn-submit" data-magnetic>
+        <span class="btn-text">Envoyer ma demande</span>
+        <span class="btn-bg"></span>
+        <svg viewBox="0 0 24 24" width="20"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+      </button>
+      <p class="cform-note">Réponse garantie sous 24h ouvrables.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ░░ FOOTER ░░ -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-logo">
+      <span class="footer-logo-p">P</span>
+      <div>
+        <strong>La Propriété</strong>
+        <span>Entretien ménager professionnel</span>
+      </div>
+    </div>
+    <nav class="footer-nav">
+      <a href="#services">Services</a>
+      <a href="#process">Processus</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="footer-contact">
+      <a href="tel:5145625734">514-562-5734</a>
+      <a href="mailto:info@laproprietesdm.ca">info@laproprietesdm.ca</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> La Propriété. Tous droits réservés.</span>
+    <span>Grand Montréal &amp; environs</span>
+  </div>
+</footer>
+
+<!-- ░░ MOBILE CTA ░░ -->
+<a href="tel:5145625734" class="mobile-cta" aria-label="Appeler">
+  <svg viewBox="0 0 24 24" width="22" height="22"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" fill="currentColor"/></svg>
+</a>
+
+<!-- ░░░░░░░░░░░░░░ SCRIPTS ░░░░░░░░░░░░░░ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
